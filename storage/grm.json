@@ -1,0 +1,920 @@
+[
+    {
+        "memory_id": "5fb45efa-4b39-4270-9afe-d8b40659a292",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:15:43.629972",
+        "last_used": "2026-07-23T06:15:43.629972",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "global"
+        }
+    },
+    {
+        "memory_id": "16619ac0-1af4-4fa9-8dde-88c5b775a221",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.086031",
+        "last_used": "2026-07-23T06:23:27.086031",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "79100c5e-84e5-49ec-aaff-94ebd5903d3d",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.120623",
+        "last_used": "2026-07-23T06:23:27.120623",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "c68f3b8f-4cb1-403a-a39c-5e9387e2a859",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.131438",
+        "last_used": "2026-07-23T06:23:27.131438",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "f2f8cda3-2798-4894-b5cd-b8c7700d0755",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.142044",
+        "last_used": "2026-07-23T06:23:27.142044",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "6b467804-47ad-4a62-b618-64dd1d98a59f",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.152651",
+        "last_used": "2026-07-23T06:23:27.152651",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "e969117a-f853-4fca-aafe-71280b810c52",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.164781",
+        "last_used": "2026-07-23T06:23:27.164781",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "6fc332e6-02c5-4b95-b417-a007cd223ae4",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.173378",
+        "last_used": "2026-07-23T06:23:27.173378",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "a01066a2-7d2a-41a4-8ee6-bced2db24eb9",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.182673",
+        "last_used": "2026-07-23T06:23:27.182673",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "31137928-3b1b-4e5f-9eca-cbe7e6e6212d",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.192485",
+        "last_used": "2026-07-23T06:23:27.192485",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "e07e7063-c48f-4a1f-ba49-674ce2c9bf11",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:23:27.203283",
+        "last_used": "2026-07-23T06:23:27.203283",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "031db529-e761-4090-9fbe-b9913afdcdda",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:39:14.776992",
+        "last_used": "2026-07-23T06:39:14.776992",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "146958bb-b0d0-41f0-908d-1f69a3511bcc",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "Knowledge Alignment",
+        "current_state": "ddc6edb3-2c49-4285-b22d-0beba83b4b58",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:50:09.183537",
+        "last_used": "2026-07-23T06:50:09.183537",
+        "metadata": {
+            "candidate": "Knowledge Transformation",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "5b3a692e-f77d-4a5e-83c4-e12309d67a5a",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:50:49.265214",
+        "last_used": "2026-07-23T06:50:49.265214",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "66d4f63d-a096-4418-9c5a-4482018fa809",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.798412",
+        "last_used": "2026-07-23T06:51:02.798412",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "4d872ecd-7e85-4fda-b5d9-7653198bec7b",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.826859",
+        "last_used": "2026-07-23T06:51:02.826859",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "de971048-cb7d-44ce-bfe6-acf30af88058",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.844908",
+        "last_used": "2026-07-23T06:51:02.844908",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "57c66d24-a779-4891-a64a-894a4bea611d",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.860433",
+        "last_used": "2026-07-23T06:51:02.860433",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "c31a4ec9-3a72-482c-92e6-31906de8ef54",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.875293",
+        "last_used": "2026-07-23T06:51:02.875293",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "a423b3cb-b754-4677-b180-26a451f56b83",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.888798",
+        "last_used": "2026-07-23T06:51:02.888798",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "ff948d91-1699-4400-8277-bba048991813",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.903292",
+        "last_used": "2026-07-23T06:51:02.903292",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "c9f65052-4a2f-4d69-a030-dd922e191476",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.916434",
+        "last_used": "2026-07-23T06:51:02.916434",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "ef0516d4-2fef-41c7-b0c7-d1e3bef6f110",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.932812",
+        "last_used": "2026-07-23T06:51:02.932812",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "f287d863-260c-4d77-b670-70575dbf2a70",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:51:02.950171",
+        "last_used": "2026-07-23T06:51:02.950171",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "61c0bb68-3bef-4310-8cc4-1085914672d9",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.146192",
+        "last_used": "2026-07-23T06:54:38.146192",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "7fe52507-e171-47da-83a8-eea7f075d5f0",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.189344",
+        "last_used": "2026-07-23T06:54:38.189344",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "6a4dedf5-30e5-4dbb-9bd8-87d8e2377deb",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.205711",
+        "last_used": "2026-07-23T06:54:38.205711",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "b6e7f494-7f30-479e-89ae-f4456d008136",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.223269",
+        "last_used": "2026-07-23T06:54:38.223269",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "b5696f18-2620-4f7c-9c39-4752d6f2f67f",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.240728",
+        "last_used": "2026-07-23T06:54:38.240728",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "c6c0fd9e-a3a7-40f6-96f0-8f05533ef52b",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.258300",
+        "last_used": "2026-07-23T06:54:38.258300",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "bc515c08-87a4-4116-b3a7-5241b47a40de",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.274783",
+        "last_used": "2026-07-23T06:54:38.274783",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "2b2b99b4-f870-46ec-9c40-45a7b4172f9e",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.293479",
+        "last_used": "2026-07-23T06:54:38.293479",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "f7f30638-b593-47a2-a158-f9f53c7e7711",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.311285",
+        "last_used": "2026-07-23T06:54:38.311285",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    },
+    {
+        "memory_id": "7f9df491-29df-4bda-bf95-6852c52aaa35",
+        "gap": {
+            "knowledge": 0.0,
+            "resources": 0.0,
+            "constraints": 0.0,
+            "memory": 0.0,
+            "environment": 0.0
+        },
+        "transformation": "State Evolution",
+        "current_state": "fcf9640b-a864-4d63-af60-ba8524e4c4b8",
+        "future_state": "GOAL-001",
+        "predicted_tension": 0.0,
+        "observed_tension": 0.0,
+        "prediction_error": 0.0,
+        "execution_cost": 0.2,
+        "reliability": 0.8,
+        "confidence": 0.8,
+        "success": false,
+        "reuse_count": 0,
+        "created_at": "2026-07-23T06:54:38.328846",
+        "last_used": "2026-07-23T06:54:38.328846",
+        "metadata": {
+            "candidate": "Future State",
+            "exploration_mode": "reuse"
+        }
+    }
+]
